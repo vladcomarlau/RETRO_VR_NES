@@ -46,6 +46,9 @@ The player is placed in an interactive environment (a retro room with a CRT TV o
      /Users/user/Library/Android/sdk/platform-tools/adb kill-server
      rm -f ~/.android/adbkey ~/.android/adbkey.pub
      /Users/user/Library/Android/sdk/platform-tools/adb start-server
+  
+     Install the apk on the Quest:
+     /Users/user/Library/Android/sdk/platform-tools/adb install -r 1.apk
 
 
 ## License
