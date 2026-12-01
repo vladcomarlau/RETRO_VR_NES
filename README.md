@@ -30,7 +30,7 @@ The player is placed in an interactive environment (a retro room with a CRT TV o
 
 2. **Installation:**
    ```bash
-   git clone https://github.com/username/repo-name.git
+   git clone https://github.com/vladcomarlau/RETRO_VR_NES
    ```
 
 3. **Running:**
