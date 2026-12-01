@@ -21,8 +21,8 @@ The player is placed in an interactive environment (a retro room with a CRT TV o
 - RUCSĂNDOIU Andrei
 - COMÂRLĂU Vlad-Constantin
 
-[!TIP]
-Task specific files are in /Assets/Project/
+> [!TIP]
+> Task specific files are in /Assets/Project/
 
 ## Setup and Running
 
