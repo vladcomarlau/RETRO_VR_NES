@@ -39,6 +39,14 @@ The player is placed in an interactive environment (a retro room with a CRT TV o
    * Open the project in Unity.
    * Ensure the Meta XR Core SDK and UNES packages are imported correctly.
    * Connect the Meta Quest 2 headset and compile the application using *Build and Run*.
+   * If device is still unauthorized
+     /Users/user/Library/Android/sdk/platform-tools/adb devices
+  
+     Reset RSA for adb:
+     /Users/user/Library/Android/sdk/platform-tools/adb kill-server
+     rm -f ~/.android/adbkey ~/.android/adbkey.pub
+     /Users/user/Library/Android/sdk/platform-tools/adb start-server
+
 
 ## License
 
