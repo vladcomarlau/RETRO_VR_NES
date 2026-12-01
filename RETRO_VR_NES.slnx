@@ -8,5 +8,4 @@
   <Project Path="Assembly-CSharp-firstpass.csproj" />
   <Project Path="SteamVR_Actions.csproj" />
   <Project Path="SteamVR_Windows_EditorHelper.csproj" />
-  <Project Path="MeshyAssembly.csproj" />
 </Solution>

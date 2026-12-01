@@ -94,6 +94,35 @@ namespace Aya.UNES
             }
         }
 
+        //Controls
+        public void PressButton(string button)
+        {
+            if (!GameStarted || _controller == null) return;
+            _controller.PressKey(GetKeyCode(button));
+        }
+
+        public void ReleaseButton(string button)
+        {
+            if (!GameStarted || _controller == null) return;
+            _controller.ReleaseKey(GetKeyCode(button));
+        }
+
+        private KeyCode GetKeyCode(string button)
+        {
+            switch (button.ToUpper())
+            {
+                case "A": return KeyConfig.A;
+                case "B": return KeyConfig.B;
+                case "START": return KeyConfig.Start;
+                case "SELECT": return KeyConfig.Select;
+                case "UP": return KeyConfig.Up;
+                case "DOWN": return KeyConfig.Down;
+                case "LEFT": return KeyConfig.Left;
+                case "RIGHT": return KeyConfig.Right;
+                default: return KeyCode.None;
+            }
+        }
+
         #region Monobehaviour
 
         public void Awake()
@@ -185,5 +214,6 @@ namespace Aya.UNES
         } 
 
         #endregion
+
     }
 }

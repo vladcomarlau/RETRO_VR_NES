@@ -1,9 +1,0 @@
-Reset RSA for adb
-/Users/user/Library/Android/sdk/platform-tools/adb kill-server
-rm -f ~/.android/adbkey ~/.android/adbkey.pub
-/Users/user/Library/Android/sdk/platform-tools/adb start-server
-
-
-
-install apk on Quest
-/Users/user/Library/Android/sdk/platform-tools/adb install -r 1.apk
