@@ -29,10 +29,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Brightness: 1.45
-    - _Curvature: 0.413
+    - _Brightness: 2
+    - _Curvature: 0.209
     - _ScanlineIntensity: 0.969
-    - _VignetteStrength: 0.582
+    - _VignetteStrength: 1
     m_Colors: []
   m_BuildTextureStacks: []
   m_AllowLocking: 1
