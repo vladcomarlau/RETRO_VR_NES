@@ -35,9 +35,37 @@ namespace Aya.UNES
 
         public void Boot(byte[] romData)
         {
+            StopEmulatorThread();
+            _rendererRunning = true;
+            GameStarted = false;
+
             InitInput();
             InitRenderer();
             BootCartridge(romData);
+        }
+
+        public void Eject()
+        {
+            StopEmulatorThread();
+            GameStarted = false;
+            _emu = null;
+
+            if (RenderTexture != null)
+            {
+                RenderTexture active = RenderTexture.active;
+                RenderTexture.active = RenderTexture;
+                GL.Clear(true, true, Color.black);
+                RenderTexture.active = active;
+            }
+        }
+
+        private void StopEmulatorThread()
+        {
+            _rendererRunning = false;
+            if (_renderThread != null && _renderThread.IsAlive)
+            {
+                _renderThread.Join(100);
+            }
         }
 
         public void LoadSaveData(byte[] saveData)
