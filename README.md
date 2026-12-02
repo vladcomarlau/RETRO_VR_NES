@@ -4,6 +4,8 @@ The project is an immersive virtual reality experience that allows users to play
 
 The player is placed in an interactive environment (a retro room with a CRT TV or an arcade room) and has the freedom to physically interact with the virtual equipment.
 
+[![Demo video](https://img.youtube.com/vi/LhAoFMpw-wg/0.jpg)](https://www.youtube.com/watch?v=LhAoFMpw-wg)
+
 ## Core Features
 
 - **Game Selection and Running:** Interactive menu for loading NES games. The emulator's video output is mapped in real-time onto the screens of the 3D objects in the Unity scene.
